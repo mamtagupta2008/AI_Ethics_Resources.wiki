@@ -11,3 +11,5 @@ Resources for Personalized learning design: This page is created to consolidate 
 [Design approach for Creative Design](https://uxplanet.org/5-design-approaches-to-start-a-new-creative-project-3b548073cb90)
 
 [Using AI for personalized learning](https://www.thetechedvocate.org/using-ai-to-personalize-education-for-everyone/)
+
+[pros and cons of AI in education system](https://medium.com/@oleksii_kh/10-pros-and-cons-of-ai-in-education-c7c1b69a89b2)
